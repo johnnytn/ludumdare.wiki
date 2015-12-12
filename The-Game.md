@@ -1,2 +1,2 @@
 # Resumo
-O jogo `<>` irá se basear nos antigos jogos do `Game Watch`, que consistem em movimentos lentos e temporalizados, no qual o jogador tem como objetivo coletar o máximo de pizzas possíveis feitas pelo cozinheiro(`pizzaiolo`) , e entrega-las para o homem que fará as entregas.
+O jogo `<>` irá se basear nos antigos jogos do **Game Watch**, que consistem em movimentos lentos e temporalizados, no qual o jogador tem como objetivo coletar o máximo de pizzas possíveis feitas pelo cozinheiro(`pizzaiolo`) , e entrega-las para o homem que fará as entregas.
