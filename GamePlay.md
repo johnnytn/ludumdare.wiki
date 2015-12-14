@@ -4,17 +4,11 @@
 
 # Pontuação
 
-- //TODO :  definir 
-- Cada pizza que o jogar conseguir **coletar e entregar** uma pontuação será somada a sua pontuação final, porém quanto mais pizzas o jogador conseguir coletar mais o seu multiplicador irá aumentar a pontuação na hora da entrega das pizzas.
+- Cada pizza que o jogar conseguir **coletar e entregar** uma pontuação será somada a sua pontuação final, porém após entregar-las o jogador terá que esperar por um tempo até o **motoboy** voltar de suas entregas para só assim colocar  novamente as pizzas na moto.
 
 # Fim do Jogo
 
-- **Completando o jogo**
-
-- //TODO :  definir 
-
 - **Game over**
 
-- //TODO :  definir 
 - O jogo se encerrará após o jogador deixar 3  pizzas caírem no chão
 
