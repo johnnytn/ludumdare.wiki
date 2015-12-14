@@ -1,5 +1,5 @@
 # Resumo
-O jogo `<TODO : definir nome >` irá se basear nos antigos jogos do **Game & Watch**, que consistem em movimentos lentos e temporalizados, no qual o jogador tem como objetivo coletar o máximo de pizzas possíveis feitas pelo *pizzaiolo* , e entrega-las para o homem que fará as entregas.
+O jogo `<TODO : definir nome >` irá se basear nos antigos jogos do **Game & Watch**, que consistem em movimentos lentos e temporalizados, no qual o jogador tem como objetivo coletar o máximo de pizzas possíveis feitas pelo *pizzaiolo* , e entrega-las para o entregador que fará as entregas.
 
 # Exemplo de jogo do Game & Watch
 
